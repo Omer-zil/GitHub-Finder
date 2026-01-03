@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="image/social.png">
+</head>
+<body>
+
+  <main class="app">
+   <div class="mid-top">
+    <div class="button">
+          <button class="theme-toggle" aria-label="Toggle theme">
+    <img src="image/moon (1).png" alt="Theme toggle">
+    </button>
+    </div>
+   <div class="heading">
+    <h1>GitHub Profile Finder</h1>
+    <p class="subtitle">Search GitHub users and view their profiles</p>
+   </div> 
+  </div> 
+
+    <form class="search">
+      <input type="text" id="username" placeholder="Enter GitHub username" required />
+      <button type="submit">Search</button>
+    </form>
+
+    <p class="loading hidden">Loading...</p>
+    <p class="error hidden"></p>
+
+    <div class="profile hidden">
+      <img id="avatar">
+      <h2 id="name"></h2>
+      <p id="bio"></p>
+
+      <div class="stats">
+        <div><strong id="repos"></strong><span>Repos</span></div>
+        <div><strong id="followers"></strong><span>Followers</span></div>
+        <div><strong id="following"></strong><span>Following</span></div>
+      </div>
+
+      <a id="profileLink" target="_blank">View Profile</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
